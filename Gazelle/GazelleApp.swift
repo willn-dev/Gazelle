@@ -13,5 +13,6 @@ struct GazelleApp: App {
         WindowGroup {
             ContentView()
         }
+        .defaultSize(width: 500, height: 110)
     }
 }
