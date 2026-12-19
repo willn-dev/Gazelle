@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0F46839330D630BC0020E6C9 /* KeyboardShortcuts in Frameworks */ = {isa = PBXBuildFile; productRef = 0F46839230D630BC0020E6C9 /* KeyboardShortcuts */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		0FCA8CC930CF0E28002823BA /* Gazelle.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Gazelle.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0F46839330D630BC0020E6C9 /* KeyboardShortcuts in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = Gazelle;
 			packageProductDependencies = (
+				0F46839230D630BC0020E6C9 /* KeyboardShortcuts */,
 			);
 			productName = Gazelle;
 			productReference = 0FCA8CC930CF0E28002823BA /* Gazelle.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 0FCA8CC030CF0E28002823BA;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0F46839130D630BC0020E6C9 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 0FCA8CCA30CF0E28002823BA /* Products */;
 			projectDirPath = "";
@@ -325,6 +334,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0F46839130D630BC0020E6C9 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sindresorhus/KeyboardShortcuts?utm_source=chatgpt.com";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0F46839230D630BC0020E6C9 /* KeyboardShortcuts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0F46839130D630BC0020E6C9 /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */;
+			productName = KeyboardShortcuts;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 0FCA8CC130CF0E28002823BA /* Project object */;
 }

@@ -2,17 +2,22 @@
 //  GazelleApp.swift
 //  Gazelle
 //
-//  Created by Will Nalepinski on 12/13/26.
+//  Created by Will N on 12/13/26.
 //
 
 import SwiftUI
+import AppKit
 
 @main
 struct GazelleApp: App {
+    
+    
+    @NSApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
+    
+    
     var body: some Scene {
-        WindowGroup {
-            ContentView()
+        Settings{
+            EmptyView()
         }
-        .defaultSize(width: 500, height: 110)
-    }
+      }
 }

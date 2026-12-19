@@ -1,0 +1,15 @@
+{
+  "originHash" : "505401720c2f4ba1094193e9b5d49128c45eff379d21c381429398373ca57ac0",
+  "pins" : [
+    {
+      "identity" : "keyboardshortcuts?utm_source=chatgpt.com",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sindresorhus/KeyboardShortcuts?utm_source=chatgpt.com",
+      "state" : {
+        "revision" : "772133d9dbe800fdac0473226822994c5c162c58",
+        "version" : "3.1.0"
+      }
+    }
+  ],
+  "version" : 3
+}
