@@ -33,7 +33,6 @@ class SearchPanel: NSPanel {
 
 class PanelControl: NSObject {
     var panel: NSPanel!
-    
     override init() {
         super.init()
         

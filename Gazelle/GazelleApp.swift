@@ -14,10 +14,36 @@ struct GazelleApp: App {
     
     @NSApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
     
+    var menuBarIcon: NSImage {
+        let image = NSImage(named: "MenuBarIcon")!
+        image.size = NSSize(width: 19, height: 18)
+        image.isTemplate = true
+        return image
+    }
+    
+    
     
     var body: some Scene {
         Settings{
-            EmptyView()
+            SettingsView()
         }
-      }
+        .defaultLaunchBehavior(.suppressed)
+        
+        
+        MenuBarExtra{
+            SettingsLink{
+                Text("Settings")
+            }
+            
+            Divider()
+            
+            Button("Quit Gazelle"){
+                NSApp.terminate(nil)
+            }
+            
+        } label: {
+            Image(nsImage: menuBarIcon)
+        }
+        
+    }
 }
